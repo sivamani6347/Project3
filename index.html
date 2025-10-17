@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+
+    <style>
+      html, body {
+      overflow-x: hidden;
+      width: 100%;
+      }
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+
+
+        }
+        .container1{
+            height: 130vh;
+            width: 100%;
+            background-image: url("./jumbo_background\ \(1\)\ -\ Copy.jpg");
+            font-family: Arial, sans-serif;
+           
+
+        }
+
+
+       
+
+  #menu-toggle {
+    display: none;
+                       
+  }
+
+   .menu-btn {
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    color: black;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+    position: fixed; 
+    top: 170px;
+    right: 200px;       
+    z-index: 1;
+}
+
+
+ 
+  .menu-box {
+    position: fixed;
+    top: 250px;
+    right: 165px;      
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    display: none;
+    flex-direction: column;
+    z-index: 2;
+}
+
+
+  
+  .menu-box a {
+    text-decoration: none;
+    color: #333;
+    padding: 12px 30px;
+  }
+
+  
+  .menu-box a:hover {
+    background-color: greenyellow;
+  }
+
+  #menu-toggle:checked + label + .menu-box {
+    display: flex;
+  }
+
+ 
+  #menu-toggle:checked + label {
+    transform: rotate(45deg);           
+  }
+        
+
+
+
+        .icon{
+            position: relative;
+            display: inline;
+            color: white;
+            top: 260px;
+            left: 670px;
+        }
+        .app{
+            position: relative;
+            font-size: 60px;
+            top: 190px;
+            left: 740px;
+            color: white;
+        }
+        .ph{
+
+            position: relative;
+            text-align: center;
+            top:210px; 
+            color: white;
+            font-style:initial;
+            font-size:xx-large;
+            padding-bottom: 50px;
+        }
+        .pre{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: absolute;
+            color: white;
+            font-size: x-large;
+            top:420px;
+            left: 380px;
+            padding-top: 60px;
+        
+        }
+        .btn{
+            display: flex;
+            gap: 30px;
+        }
+       .btn1 {
+        background-color: white;
+        color: black;
+        border: none;
+        padding: 5px 5px;
+        border-radius: 8px;
+        position: relative;
+        top: 400px;
+        left: 650px;
+        cursor: pointer;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+       
+        
+       
+        }
+        .btn1:hover{
+            transform: translatey(7px);
+        }
+        .features-section{
+            text-align: center;
+            padding: 50px 20px;
+            background-image: url("./black_bg.png");
+            font-family: Arial, sans-serif;
+            
+        }
+        .features-section h2 {
+        font-size: 2rem;
+        margin-bottom: 40px;
+      
+        }
+
+        .features-container{
+            display: flex;
+            
+            justify-content:center;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            background-color: #f2f2f2;
+            padding: 40px 0px; 
+            margin-bottom: 40px;
+            
+            
+           
+        }
+        .features-section h2 {
+        color: white;
+        font-size: 30px;
+        margin-bottom: 50px;
+        /* letter-spacing: 2px; */
+        }
+        .feature-box{
+            
+            height: 350px;
+            width: 200px;
+           background: white;
+           padding: 20px;
+           border-radius: 15px;
+            
+            flex: 1 1 200px;
+            max-width: 250px; 
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            margin-bottom: 70px;
+
+        }
+        .feature-box ion-icon {
+        font-size: 2.5rem;
+        color: #4caf50;
+        margin-bottom: 15px;
+        }
+        .feature-box:hover {
+        transform: translateY(-10px);
+        background-color: aqua;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+        .section3{
+            text-align: center;
+            
+        }
+        .container3{
+            height: 100vh;
+            width: 100vw;
+            background-image: url("./download_background\ \(1\).jpg");
+            font-family: Arial, sans-serif;
+        }
+        .container3 h2{
+            padding:80px;
+            color: white;
+            font-size: 40px;
+        }
+        .container3 pre{
+            color: #f2f2f2;
+            font-size: larger;
+            padding-bottom: 70px;
+        }
+        .container3 h1{
+            color: #f2f2f2;
+            font-size: 100px;
+            font-style:normal;
+            padding-bottom: 30px;
+        }
+                .container3 p{
+                    color: #f2f2f2;
+                    font-size: 18px;
+                    padding-bottom: 60px;
+                }
+                .container3 img{
+                transition: 0.3s;
+                }
+        .container3 img:hover{
+            transform: scale(1.1);
+           
+        }
+
+        .section4{
+            text-align: center;
+        }
+        .container4{
+             height: 100vh;
+            width: 100vw;
+            background-image: url("./black_bg.png");
+            font-family: Arial, sans-serif;
+            
+        }
+        .container4 h1{
+            color: #f2f2f2;
+            padding-top: 50px;
+            font-size: 40px;
+            padding-bottom: 50px;
+        }
+        .container4 pre{
+            color: #f2f2f2;
+            font-size: 15px;
+            padding-bottom: 40px;
+        }
+        .input-box {
+             display: flex;
+            text-align: center;
+            padding-bottom: 10px;
+            color: #f2f2f2;
+            
+
+        }
+        .contact-form{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+           
+        }
+        .input-box input,
+.input-box textarea {
+  width: 100%;
+  background: transparent; 
+  border: none;           
+  border-bottom: 2px solid white; 
+  color: white;
+  padding: 0px 0px;
+  outline: none;           
+  font-size: 16px;
+}
+.input-box input::placeholder,
+.input-box textarea::placeholder {
+    color: gray;
+}
+button{
+    background: #2a5d7c;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.social-icons {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      align-items: center;
+    position: relative;
+    bottom: 100px;
+    }
+
+    .social-icons a {
+      font-size: 40px;
+      transition: transform 0.3s;
+    }
+
+    .social-icons a:hover {
+      transform: scale(1.2);
+    }
+
+    
+    .facebook  { color: #1877f2; } 
+    .twitter   { color: #1da1f2; } 
+    .youtube   { color: #ff0000; }  
+    .camera    { color: #e1306c; } 
+    
+    
+
+    html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+.container1, .container3, .container4, .features-section {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+* {
+  max-width: 100vw;
+}
+
+
+
+@media (max-width: 768px) {
+
+ 
+  html, body {
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  
+  .container1, .container3, .container4, .features-section {
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+  }
+
+
+  .menu-btn {
+    top: 40px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    font-size: 28px;
+  }
+
+  .menu-box {
+    top: 100px;
+    right: 10px;
+    width: 160px;
+  }
+
+  
+  .icon {
+    top: 150px;
+    left: 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  .app {
+    position: relative;
+    top: 170px;
+    left: 0;
+    font-size: 45px;
+    text-align: center;
+  }
+
+  .ph {
+    top: 180px;
+    font-size: 20px;
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .pre {
+    position: relative;
+    top: 200px;
+    left: 0;
+    text-align: center;
+    font-size: 16px;
+    padding: 0 15px;
+  }
+
+  .btn {
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    top: 220px;
+    left: 0;
+    gap: 15px;
+  }
+
+  .btn1 {
+    top: 0;
+    left: 0;
+    padding: 10px 15px;
+    font-size: 16px;
+  }
+
+ 
+  .features-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .feature-box {
+    width: 80%;
+    max-width: 300px;
+    height: auto;
+  }
+
+
+  .container3 h2 {
+    font-size: 28px;
+    padding: 40px 0 20px;
+  }
+
+  .container3 h1 {
+    font-size: 50px;
+  }
+
+  .container3 pre {
+    font-size: 16px;
+    white-space: pre-line;
+    padding: 0 10px;
+  }
+
+  .container3 p {
+    font-size: 16px;
+    padding: 0 20px;
+  }
+
+  .container3 img {
+    width: 70%;
+  }
+
+
+  .container4 {
+    height: auto;
+    padding-bottom: 60px;
+  }
+
+  .container4 h1 {
+    font-size: 28px;
+  }
+
+  .container4 pre {
+    font-size: 14px;
+    white-space: pre-line;
+    padding: 0 15px;
+  }
+
+  .input-box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .input-box input,
+  .input-box textarea {
+    width: 90%;
+  }
+
+  .social-icons {
+    flex-wrap: wrap;
+    gap: 15px;
+    bottom: 0;
+    margin-top: 40px;
+  }
+
+  .social-icons a {
+    font-size: 32px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .app {
+    font-size: 36px;
+  }
+
+  .ph {
+    font-size: 18px;
+  }
+
+  .btn1 {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .feature-box {
+    width: 90%;
+  }
+
+  .container3 h1 {
+    font-size: 36px;
+  }
+
+  .container3 img {
+    width: 80%;
+  }
+}
+
+  
+
+
+    </style>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+        
+
+    <div class="container1">
+
+       
+      <input type="checkbox" id="menu-toggle">
+<label for="menu-toggle" class="menu-btn">+</label>
+<div class="menu-box">
+  <a href="#">Home</a>
+  <a href="#feature">Features</a>
+  <a href="#download">Download</a>
+  <a href="#">Fan Page</a>
+  <a href="#contact">Contact</a>
+  <a href="#">Elements</a>
+</div>
+
+ 
+
+        <center class="icon"><ion-icon name="phone-portrait-outline" style="font-size:60px;"></ion-icon></center>
+        <h1 class="app">APP</h1>
+        <h3 class="ph">Your&nbsp; App &nbsp;Name</h3>
+        <pre class="pre">           This is an app landing page from templatemo.Credits go to
+           Bootstrap,Stocksnap.io for images,Subtlepatterns.com for
+                            background patterns.
+        </pre>
+        <div class="btn">
+            <button class="btn1"> <ion-icon name="menu" style="font-size:40px"></ion-icon>  &nbsp;Features</button>
+            <button class="btn1"> <ion-icon name="arrow-down-circle-sharp" style="font-size:40px"></ion-icon> &nbsp;Download</button>
+        </div>
+    </div>
+
+
+
+    <section class="features-section">
+    <h2 id="feature">⋯ Features ⋯</h2>
+
+    <div class="features-container">
+      <div class="feature-box">
+        <ion-icon name="musical-notes-outline"></ion-icon>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+
+      <div class="feature-box">
+        <ion-icon name="leaf-outline"></ion-icon>
+        <p>Quis nostrud exercitation ullamco laboris nisi ut aliquip. Duis aute irure dolor in reprehenderit in voluptate velit esse.</p>
+      </div>
+
+      <div class="feature-box">
+        <ion-icon name="boat-outline"></ion-icon>
+        <p>Cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt.</p>
+      </div>
+
+      <div class="feature-box">
+        <ion-icon name="trophy-outline"></ion-icon>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+    </div>
+  </section>
+
+    <section class="section3">
+        <div class="container3">
+            <h2 id="download">⋯ Download ⋯</h2>
+            <pre> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+
+eiusmod tempor incididunt ut labore et dolore magna aliqua.Ut
+
+    enim ad minim veniam,quis nostrud exercitation.</pre>
+            <h1>15,050,500</h1>
+            <p>Over 15 millions user on Google play store</p>
+            <a href="https://play.google.com/store/apps?hl=en_IN"><img src="./download_btn (1).png" alt=""></a>
+    </div></section>
+    
+    
+    
+    
+    <section class="section4"><div class="container4">
+        <h1 id="contact">⋯ Contact ⋯</h1>
+        <pre><ion-icon name="location-sharp"></ion-icon>1234 Lincoln Way,San Francisco,California
+
+ <ion-icon name="mail-sharp"></ion-icon>Email:info@company.com
+
+ <ion-icon name="call"></ion-icon>phone:010-020-0340
+        </pre>
+        
+<div class="contact-form">
+  <form >
+    <div class="input-box">
+        <ion-icon name="people-sharp"></ion-icon>&nbsp;&nbsp;
+            <input type="text"  id="name" placeholder="Name" required>
+    </div>
+    <div class="input-box">
+      <ion-icon name="at"></ion-icon>&nbsp;&nbsp;<input type="email" placeholder="Email" required>
+    </div>
+    <div class="input-box">
+      <ion-icon name="mail-outline"></ion-icon>&nbsp;&nbsp;<textarea placeholder="Message" required></textarea>
+    </div>
+    <button type="submit">Send</button>
+  </form>
+    </div>
+    </div>
+    </section>
+    
+    <div class="social-icons">
+    <a href="https://www.facebook.com/" class="facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+    <a href="https://x.com/?lang=en" class="twitter"><ion-icon name="logo-twitter"></ion-icon></a>
+    <a href="https://www.youtube.com/feed/history" class="youtube"><ion-icon name="logo-youtube"></ion-icon></a>
+    <a href="https://opencamera.org.uk/" class="camera"><ion-icon name="camera-outline"></ion-icon></a>
+  </div>
+    
+</body>
+</html>
